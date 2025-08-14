@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crop MD — Smart Crop Monitoring</title>
+  <meta name="description" content="Crop MD is a smart, mobile-first platform for crop monitoring and disease detection using your camera.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="brand" aria-label="Crop MD home">
+        <img class="brand__logo" src="./logo.png" alt="Crop MD Logo" />
+        <span class="brand__name">Crop MD</span>
+      </a>
+      <nav class="nav" id="navMenu" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#screens">Screens</a>
+        <a href="#download">Download</a>
+        <a href="#cta" class="btn btn--sm btn--primary">Get Started</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-controls="navMenu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <!-- Decorative background handled via CSS gradients; removed external image to avoid 404s -->
+      <div class="container hero__content">
+        <div class="hero__text">
+          <h1>Diagnose crop issues in seconds</h1>
+          <p>Crop MD uses your phone’s camera and smart analysis to help you detect crop diseases, keep a record, and act fast.</p>
+          <div class="hero__cta">
+            <a href="#cta" class="btn btn--primary">Get Started</a>
+            <a href="#features" class="btn btn--ghost">Learn More</a>
+          </div>
+          <div class="hero__badges">
+            <span class="badge">Fast</span>
+            <span class="badge">Accurate</span>
+            <span class="badge">Mobile-first</span>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="mockup-card" aria-hidden="true">
+            <div class="mockup-card__camera"></div>
+            <div class="mockup-card__content">
+              <div class="mockup-card__chip"></div>
+              <div class="mockup-card__line"></div>
+              <div class="mockup-card__line mockup-card__line--short"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section__header animate-on-scroll">
+          <h2 class="section__title">Why Farmers Choose Crop MD</h2>
+          <!-- <p class="section__subtitle">Join thousands of farmers who trust our AI-powered crop monitoring solution</p> -->
+        </div>
+        <div class="features">
+          <div class="card card--feature">
+            <div class="card__icon">📷</div>
+            <h3 class="card__title">AI-Powered Analysis</h3>
+            <p class="card__desc">Advanced machine learning provides high accuracy in disease identification from your photos.</p>
+            <div class="card__highlight">High Accuracy</div>
+          </div>
+          <div class="card card--feature">
+            <div class="card__icon">🔒</div>
+            <h3 class="card__title">Enterprise Security</h3>
+            <p class="card__desc">Bank-level encryption and GDPR compliance. Your farm data stays completely private.</p>
+            <div class="card__highlight">GDPR Compliant</div>
+          </div>
+          <div class="card card--feature">
+            <div class="card__icon">📊</div>
+            <h3 class="card__title">Smart Analytics</h3>
+            <p class="card__desc">Track crop health trends, predict issues, and optimize yields with data-driven insights.</p>
+            <div class="card__highlight">Predictive AI</div>
+          </div>
+          <div class="card card--feature">
+            <div class="card__icon">⚡</div>
+            <h3 class="card__title">Lightning Fast</h3>
+            <p class="card__desc">Get results quickly. Works offline and syncs when you're back online.</p>
+            <div class="card__highlight">Fast Processing</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+
+    <section id="how" class="section section--alt">
+      <div class="container how">
+        <h2 class="section__title animate-on-scroll">How it works</h2>
+        <ol class="steps">
+          <li>
+            <span class="steps__num">01</span>
+            <div>
+              <h3>Open the Camera</h3>
+              <p>Use the in‑app camera to capture the affected crop area with good lighting.</p>
+            </div>
+          </li>
+          <li>
+            <span class="steps__num">02</span>
+            <div>
+              <h3>Analyze</h3>
+              <p>We process your image and surface potential issues to consider.</p>
+            </div>
+          </li>
+          <li>
+            <span class="steps__num">03</span>
+            <div>
+              <h3>Act & Track</h3>
+              <p>Take action using our guidance and keep a record for future reference.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="screens" class="section">
+      <div class="container">
+        <h2 class="section__title animate-on-scroll">In the app</h2>
+        <div class="screens">
+          <div class="screen-card"><span>Camera</span></div>
+          <div class="screen-card"><span>Analysis</span></div>
+          <div class="screen-card"><span>History</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title animate-on-scroll">Download Crop MD</h2>
+        <p class="section__subtitle text-center">Get the app on your device and start monitoring your crops today</p>
+        
+        <div class="download-options">
+          <div class="download-card">
+            <div class="download-card__icon">📱</div>
+            <h3>iOS App</h3>
+            <p>Available on the App Store</p>
+            <a href="#" class="btn btn--primary download-btn">
+              <svg class="download-btn__icon" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18.71 19.5c-.83 1.24-2.71 2.5-4.71 2.5-2.5 0-4.5-1.5-4.5-1.5s-2 1.5-4.5 1.5c-2 0-3.88-1.26-4.71-2.5C.5 17.44 0 15.97 0 14.5c0-1.47.5-2.94 1.29-4.5C2.12 8.76 4 7.5 6 7.5c2.5 0 4.5 1.5 4.5 1.5s2-1.5 4.5-1.5c2 0 3.88 1.26 4.71 2.5C20.5 11.56 21 13.03 21 14.5c0 1.47-.5 2.94-1.29 4.5zM12 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/>
+              </svg>
+              Download on App Store
+            </a>
+          </div>
+          
+          <div class="download-card">
+            <div class="download-card__icon">🤖</div>
+            <h3>Android App</h3>
+            <p>Available on Google Play</p>
+            <a href="#" class="btn btn--primary download-btn">
+              <svg class="download-btn__icon" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M3,20.5V3.5C3,2.91 3.34,2.39 3.84,2.15L13.69,12L3.84,21.85C3.34,21.61 3,21.09 3,20.5M16.81,15.12L6.05,21.34L14.54,12.85L16.81,15.12M20.16,10.81C20.5,11.08 20.75,11.5 20.75,12C20.75,12.5 20.53,12.9 20.18,13.18L17.89,14.5L15.39,12L17.89,9.5L20.16,10.81M6.05,2.66L16.81,8.88L14.54,11.15L6.05,2.66Z"/>
+              </svg>
+              Get it on Google Play
+            </a>
+          </div>
+          
+          <div class="download-card">
+            <div class="download-card__icon">💻</div>
+            <h3>Web App</h3>
+            <p>Use in your browser</p>
+            <a href="#" class="btn btn--ghost download-btn">
+              <svg class="download-btn__icon" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/>
+              </svg>
+              Open Web App
+            </a>
+          </div>
+        </div>
+        
+        <div class="download-features">
+          <div class="download-feature">
+            <span class="download-feature__icon">🔒</span>
+            <span>Free to download</span>
+          </div>
+          <div class="download-feature">
+            <span class="download-feature__icon">📱</span>
+            <span>Works on all devices</span>
+          </div>
+          <div class="download-feature">
+            <span class="download-feature__icon">⚡</span>
+            <span>Instant access</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cta" class="cta">
+      <div class="container cta__inner">
+        <div class="cta__text animate-on-scroll">
+          <h2>Ready to get started?</h2>
+          <p>Start using Crop MD today and keep your crops healthy with confidence.</p>
+        </div>
+        <div class="cta__actions">
+          <a class="btn btn--primary" href="#">Open App</a>
+          <a class="btn btn--ghost" href="#features">Explore Features</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="brand">
+        <img class="brand__logo" src="./logo.png" alt="Crop MD Logo" />
+        <span class="brand__name">Crop MD</span>
+      </div>
+      <p>© <span id="year"></span> Crop MD. All rights reserved.</p>
+      <div class="footer__links">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#screens">Screens</a>
+        <a href="#download">Download</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
+
+
