@@ -1,4 +1,5 @@
 import React, { useEffect, useState, useRef } from 'react';
+import bgImage from '../bg.jpg';
 
 const Hero = () => {
   const [typedText, setTypedText] = useState('');
@@ -105,7 +106,17 @@ const Hero = () => {
   };
 
   return (
-    <section className="hero" ref={heroRef}>
+    <section 
+      className="hero" 
+      ref={heroRef}
+      style={{
+        background: `linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)), url(${bgImage})`,
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+        backgroundRepeat: 'no-repeat',
+        backgroundAttachment: 'fixed'
+      }}
+    >
       <div className="container hero__content">
         <div className="hero__text">
           <h1>

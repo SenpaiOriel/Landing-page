@@ -47,12 +47,6 @@ const Features = () => {
       highlight: 'GDPR Compliant'
     },
     {
-      icon: '📊',
-      title: 'Smart Analytics',
-      description: 'Track crop health trends, predict issues, and optimize yields with data-driven insights.',
-      highlight: 'Predictive AI'
-    },
-    {
       icon: '⚡',
       title: 'Lightning Fast',
       description: 'Get results quickly. Works offline and syncs when you\'re back online.',
